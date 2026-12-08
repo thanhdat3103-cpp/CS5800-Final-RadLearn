@@ -39,7 +39,7 @@ public class LearningController {
                 var q = Catalogue.get(key);
                 Integer a = saved.answers().get(key);
                 return new Review(key, q.prompt(), a == null ? "Unanswered" : q.options().get(a),
-                        q.options().get(q.key()), q.explanation(), q.source(), Objects.equals(a, q.key()));
+                        q.options().get(q.key()), q.explanation(), q.source(), q.isCorrect(a));
             }).toList());
         }
         return "session";

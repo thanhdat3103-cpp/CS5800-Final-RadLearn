@@ -24,7 +24,7 @@ final class WeakTopicFirst implements CaseSelection {
                 var question = Catalogue.get(id);
                 seen.add(id);
                 accuracy.computeIfAbsent(question.topic(), k -> new IntSummaryStatistics())
-                        .accept(answer == question.key() ? 1 : 0);
+                        .accept(question.isCorrect(answer) ? 1 : 0);
             });
         }
         return Catalogue.ALL.stream()

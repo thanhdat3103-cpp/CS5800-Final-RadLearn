@@ -3,7 +3,6 @@ package edu.cs5800.radlearn;
 import java.net.*;
 import java.net.http.*;
 import java.nio.file.Path;
-import java.util.regex.*;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.io.TempDir;
 import org.springframework.boot.builder.SpringApplicationBuilder;
@@ -50,6 +49,13 @@ class WebAcceptanceTest {
         assertTrue(get(path).body().contains(Catalogue.get("R01").explanation()));
         assertTrue(get(path).body().contains(Catalogue.get("R01").source()));
         assertEquals(409, post(path + "/answers", "question=R01&choice=0").statusCode());
+    }
+
+    @Test void adaptiveStartsWithAnUnseenCaseInTheWeakestTopic() throws Exception {
+        var study = session("STUDY");
+        assertEquals(302, post(study + "/answers", "question=R01&choice=1").statusCode());
+        var path = session("ADAPTIVE");
+        assertTrue(get(path).body().contains(Catalogue.get("R02").prompt()));
     }
 
     @Test void examSurvivesRestartDefersFeedbackAndGradesUnansweredAsZero() throws Exception {

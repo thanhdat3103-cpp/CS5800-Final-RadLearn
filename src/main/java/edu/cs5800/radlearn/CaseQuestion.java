@@ -16,6 +16,8 @@ public record CaseQuestion(String id, String topic, String image, String prompt,
         }
     }
 
+    public boolean isCorrect(Integer choice) { return choice != null && choice == key; }
+
     public static class Builder {
         private final String id, topic;
         private String image, source, prompt, explanation;

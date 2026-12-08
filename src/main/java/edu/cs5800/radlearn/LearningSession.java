@@ -48,6 +48,6 @@ class LearningSession {
     void finish() { phase = Phase.COMPLETED; }
 
     int score() {
-        return (int) order.stream().filter(id -> Objects.equals(answers.get(id), Catalogue.get(id).key())).count();
+        return (int) order.stream().filter(id -> Catalogue.get(id).isCorrect(answers.get(id))).count();
     }
 }
