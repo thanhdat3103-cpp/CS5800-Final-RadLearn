@@ -33,10 +33,16 @@ public class LearningFacade {
     }
 
     @Transactional
-    public UUID start(LearningMode mode) {
+    public UUID start(LearningMode mode) { return start(mode, 2); }
+
+    @Transactional
+    public UUID start(LearningMode mode, int size) {
+        if (mode == LearningMode.EXAM && (size < 1 || size > Catalogue.ALL.size())) {
+            throw new IllegalArgumentException("Choose an exam length within the case bank.");
+        }
         CaseSelection selection = switch (mode) {
             case ADAPTIVE -> new WeakTopicFirst();
-            case EXAM -> new SequentialSelection(2);
+            case EXAM -> new SequentialSelection(size);
             case STUDY -> new SequentialSelection(Catalogue.ALL.size());
         };
         var session = LearningSession.start(mode, selection.select(mode == LearningMode.ADAPTIVE ? history() : List.of()));

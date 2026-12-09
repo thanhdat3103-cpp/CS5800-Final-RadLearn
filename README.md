@@ -1,6 +1,6 @@
 # RadLearn
 
-A single-user chest radiography learning application for CS 5800 Part 1. One Spring Boot process serves HTML and image files, grades answers, and stores sessions in a local H2 file. All four introductory questions use two teaching radiographs. The content covers projections and anatomy.
+A single-user chest radiography learning application for CS 5800 Part 1. One Spring Boot process serves HTML and image files, grades answers, and stores sessions in a local H2 file. The bank contains 22 teaching questions on 20 radiographs covering anatomy, projection, technique, devices, lung, chest wall and pleural findings.
 
 ## Run
 
@@ -9,7 +9,7 @@ Use a Java 17 or newer JDK and Maven 3.9. From this directory run `mvn test` or 
 ## Use cases
 
 - **Study.** Open a chest image, choose an answer, and check it once. Read the feedback and image credit. Finish practice to review each response.
-- **Exam.** Save either of two answers, revise it, or leave it blank. Submit to reveal the key and score. A blank scores zero. A completed exam can be viewed repeatedly. Return to the home page to find an earlier session.
+- **Exam.** Choose a 2-question, 10-question or full-length exam, then save answers, revise it, or leave it blank. Submit to reveal the key and score. A blank scores zero. A completed exam can be viewed repeatedly. Return to the home page to find an earlier session.
 - **Adaptive.** Start a practice session from the home page. Unanswered cases across the learner's history come first. Within each group, sort by rising topic accuracy, then case ID. A topic without scored attempts starts at 0.5. Active exam drafts are excluded. The order is fixed for the session and saved on disk.
 
 ## Architecture
@@ -55,8 +55,12 @@ At the `local-baseline` tag, score calculation, feedback, review and adaptive st
 | view-01.jpg | Stillwaterising | [Chest Xray PA 3-8-2010.png](https://commons.wikimedia.org/wiki/File:Chest_Xray_PA_3-8-2010.png) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | view-02.jpg | Stillwaterising | [Chest Xray Lateral 3-8-2010.png](https://commons.wikimedia.org/wiki/File:Chest_Xray_Lateral_3-8-2010.png) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
-The packaged images are resized grayscale JPEGs. Original pixel orientation is preserved. The images are bundled for offline use. The proposed 20–30 curated cases and instructor or subject-matter review are later content milestones.
+The packaged images are resized grayscale JPEGs. Original pixel orientation is preserved. The images are bundled for offline use. [Image credits for the complete bank](IMAGE_CREDITS.md) give the source, author and reuse terms for every image. Teaching keys were checked against those descriptions.
 
 ## Development
 
 The implementation and tests were generated with an LLM using the course assignment and project design brief.
+
+## Project materials
+
+[Requirements, use cases and UML](docs/DESIGN.md) and [AI-assisted development record](docs/DEVELOPMENT.md).

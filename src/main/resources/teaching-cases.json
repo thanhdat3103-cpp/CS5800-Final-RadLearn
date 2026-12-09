@@ -1,0 +1,272 @@
+[
+  {
+    "id": "R05",
+    "topic": "Lung fields",
+    "image": "/images/view-05.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_lobar_pneumonia.jpg",
+    "prompt": "Which lobe contains the arrowed opacity in this case?",
+    "options": [
+      "Right middle lobe",
+      "Left upper lobe",
+      "Left lower lobe"
+    ],
+    "key": 0,
+    "explanation": "The arrow marks a right-sided opacity. The source places the lobar pneumonia in the right middle lobe."
+  },
+  {
+    "id": "R06",
+    "topic": "Pleura",
+    "image": "/images/view-06.jpg",
+    "credit": "James Heilman, MD, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Effusionhalf.PNG",
+    "prompt": "What occupies the circled region at the left base?",
+    "options": [
+      "Pleural air",
+      "Pleural fluid",
+      "A pacemaker generator"
+    ],
+    "key": 1,
+    "explanation": "The circled base is opaque. The source identifies a large left pleural effusion."
+  },
+  {
+    "id": "R07",
+    "topic": "Pleura",
+    "image": "/images/view-07.jpg",
+    "credit": "James Heilman, MD, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LargePleuralEffusionLatPlain.png",
+    "prompt": "What does the arrow indicate on this upright lateral view?",
+    "options": [
+      "A clavicle fracture",
+      "A widened trachea",
+      "Pleural effusion"
+    ],
+    "key": 2,
+    "explanation": "The arrow marks the superior border of the opacity in this lateral view of a pleural effusion."
+  },
+  {
+    "id": "R08",
+    "topic": "Anatomy",
+    "image": "/images/view-08.jpg",
+    "credit": "Prashanthns, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dextrocardia.jpg",
+    "prompt": "Which direction does the cardiac apex point in the documented case?",
+    "options": [
+      "Patient’s right",
+      "Straight toward the spine",
+      "Patient’s left"
+    ],
+    "key": 0,
+    "explanation": "The source documents a right-pointing cardiac apex. This finding is called dextrocardia."
+  },
+  {
+    "id": "R09",
+    "topic": "Technique",
+    "image": "/images/view-09.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bed_sheets_artifact_on_lateral_chest_radiograph.jpg",
+    "prompt": "What produced the linear pattern indicated by the arrow?",
+    "options": [
+      "Pleural fluid",
+      "Folded bed linen",
+      "A vascular catheter"
+    ],
+    "key": 1,
+    "explanation": "The source documents a bed-sheet artifact. The fabric folds project over the chest."
+  },
+  {
+    "id": "R10",
+    "topic": "Pleura",
+    "image": "/images/view-10.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Expired_X-ray_of_pneumothorax.jpg",
+    "prompt": "Where is the abnormal air in this expiratory image?",
+    "options": [
+      "Peritoneal cavity",
+      "Cardiac chambers",
+      "Left pleural space"
+    ],
+    "key": 2,
+    "explanation": "The case documents a left pneumothorax. The pleural air is conspicuous on this expiratory image."
+  },
+  {
+    "id": "R11",
+    "topic": "Chest wall",
+    "image": "/images/view-11.jpg",
+    "credit": "James Heilman, MD, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_rib_fractures_and_pneumothorax.jpg",
+    "prompt": "Which pair of findings is documented in this right-sided injury?",
+    "options": [
+      "Rib fractures and pneumothorax",
+      "Pleural fluid and dextrocardia",
+      "Pneumonia and a sternal fracture"
+    ],
+    "key": 0,
+    "explanation": "The source describes right rib fractures and a right pneumothorax. Trace the ribs and inspect the adjacent lung margin."
+  },
+  {
+    "id": "R12",
+    "topic": "Chest wall",
+    "image": "/images/view-12.jpg",
+    "credit": "James Heilman, MD, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fracturedribsmarked.jpg",
+    "prompt": "What lies inside the marked oval?",
+    "options": [
+      "Fracture of the left clavicle",
+      "Several old left rib fractures",
+      "Compression of a thoracic vertebra"
+    ],
+    "key": 1,
+    "explanation": "The oval marks multiple old fractures of the left ribs. Follow each rib through the marked area."
+  },
+  {
+    "id": "R13",
+    "topic": "Devices",
+    "image": "/images/view-13.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_port-a-cath_in_azygos_vein_-_anteroposterior.jpg",
+    "prompt": "What implanted device is visible in the upper chest?",
+    "options": [
+      "Pleural drain",
+      "Nasogastric tube",
+      "Venous access port"
+    ],
+    "key": 2,
+    "explanation": "The round reservoir connects to a slender catheter. The source documents an implanted venous port."
+  },
+  {
+    "id": "R14",
+    "topic": "Lung fields",
+    "image": "/images/view-14.jpg",
+    "credit": "James Heilman, MD, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barrowchest.JPG",
+    "prompt": "What diaphragm shape does this emphysema case illustrate?",
+    "options": [
+      "Flattened",
+      "Sharply tented",
+      "Interrupted at one point"
+    ],
+    "key": 0,
+    "explanation": "The source describes a flattened diaphragm and an increased front-to-back chest dimension."
+  },
+  {
+    "id": "R15",
+    "topic": "Lung fields",
+    "image": "/images/view-15.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_infant_respiratory_distress_syndrome_%28IRDS%29.png",
+    "prompt": "Which lung pattern does the neonatal case describe?",
+    "options": [
+      "Solitary round nodule",
+      "Diffuse fine granular opacities",
+      "Normal adult lung pattern"
+    ],
+    "key": 1,
+    "explanation": "The source describes low lung volume and fine granular opacities with air bronchograms."
+  },
+  {
+    "id": "R16",
+    "topic": "Chest wall",
+    "image": "/images/view-16.jpg",
+    "credit": "James Heilman, MD, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DisplacedSternalFracture.jpg",
+    "prompt": "Which bone has the fracture indicated by the red arrow?",
+    "options": [
+      "Scapula",
+      "Clavicle",
+      "Sternum"
+    ],
+    "key": 2,
+    "explanation": "The arrow marks the sternum in profile. The source identifies a displaced sternal fracture."
+  },
+  {
+    "id": "R17",
+    "topic": "Projection",
+    "image": "/images/view-17.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_in_influensa_and_H_influenzae%2C_lateral.jpg",
+    "prompt": "Which projection shows the vertebral column in profile behind the heart here?",
+    "options": [
+      "Lateral",
+      "Frontal AP",
+      "Frontal PA"
+    ],
+    "key": 0,
+    "explanation": "This is the lateral radiograph of the published examination. The thoracic vertebral bodies are seen in profile."
+  },
+  {
+    "id": "R18",
+    "topic": "Technique",
+    "image": "/images/view-18.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_in_influenza_and_Haemophilus_influenzae.jpg",
+    "prompt": "Which frontal projection is recorded for this image?",
+    "options": [
+      "Lateral",
+      "Anteroposterior (AP)",
+      "Axial"
+    ],
+    "key": 1,
+    "explanation": "The case author specifies AP acquisition for this chest image. Both AP and PA are frontal projections."
+  },
+  {
+    "id": "R19",
+    "topic": "Chest wall",
+    "image": "/images/view-19.jpg",
+    "credit": "James Heilman, MD, CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PfracturedribX.png",
+    "prompt": "What type of injury is marked on this image?",
+    "options": [
+      "Clavicle dislocation",
+      "Sternal displacement",
+      "Rib fracture"
+    ],
+    "key": 2,
+    "explanation": "The source annotation marks a rib fracture. Follow the cortex through the indicated site."
+  },
+  {
+    "id": "R20",
+    "topic": "Lung fields",
+    "image": "/images/view-20.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_COPD_exacerbation_-_lateral_view.jpg",
+    "prompt": "The case author places the opacity in which lobe?",
+    "options": [
+      "Right upper lobe",
+      "Left lower lobe",
+      "Right middle lobe"
+    ],
+    "key": 0,
+    "explanation": "The source describes an opacity in the inferior portion of the right upper lobe."
+  },
+  {
+    "id": "R21",
+    "topic": "Anatomy",
+    "image": "/images/view-21.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg",
+    "prompt": "What does the marker Sin mean on this PA image?",
+    "options": [
+      "Patient’s right",
+      "Patient’s left",
+      "Supine"
+    ],
+    "key": 1,
+    "explanation": "In this image Dx and Sin identify the patient’s right and left, respectively."
+  },
+  {
+    "id": "R22",
+    "topic": "Projection",
+    "image": "/images/view-22.jpg",
+    "credit": "Mikael Häggström, CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_%28X-ray%29.jpg",
+    "prompt": "Which projection complements the frontal image in this normal examination?",
+    "options": [
+      "Coronal CT reconstruction",
+      "Frontal AP",
+      "Lateral chest radiograph"
+    ],
+    "key": 2,
+    "explanation": "This is the lateral chest radiograph from the published normal examination."
+  }
+]

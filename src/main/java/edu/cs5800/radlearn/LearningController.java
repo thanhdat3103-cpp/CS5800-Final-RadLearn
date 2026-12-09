@@ -13,11 +13,15 @@ public class LearningController {
     @GetMapping("/")
     String home(Model model) {
         model.addAttribute("history", learning.history());
+        model.addAttribute("count", Catalogue.ALL.size());
+        model.addAttribute("images", Catalogue.ALL.stream().map(CaseQuestion::image).distinct().count());
         return "home";
     }
 
     @PostMapping("/sessions")
-    String start(@RequestParam LearningMode mode) { return redirect(learning.start(mode)); }
+    String start(@RequestParam LearningMode mode, @RequestParam(defaultValue="2") int size) {
+        return redirect(learning.start(mode, size));
+    }
 
     public record Review(String id, String prompt, String choice, String correct, String why, String source, boolean right) {}
 

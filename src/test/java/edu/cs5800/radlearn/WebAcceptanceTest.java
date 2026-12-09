@@ -77,4 +77,15 @@ class WebAcceptanceTest {
         assertEquals(302, post(path + "/finish","").statusCode());
         assertTrue(get(path).body().contains("Score: 1/2"));
     }
+
+    @Test void fullExamCanNavigateWithoutDisclosingTheAnswerKey() throws Exception {
+        var res = post("/sessions", "mode=EXAM&size=22");
+        assertEquals(302, res.statusCode());
+        String path = URI.create(res.headers().firstValue("Location").orElseThrow()).getPath();
+        assertEquals(302, post(path + "/position", "index=4").statusCode());
+        var html = get(path).body();
+        assertTrue(html.contains("Question 5 of 22"));
+        assertFalse(html.contains(Catalogue.get("R05").explanation()));
+        assertEquals(400, post("/sessions", "mode=EXAM&size=23").statusCode());
+    }
 }

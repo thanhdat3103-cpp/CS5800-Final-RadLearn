@@ -45,7 +45,20 @@ class LearningRulesTest {
         past.go(1);
         flow.submit(past, past.current(), 0);
         var strategy = new WeakTopicFirst();
-        assertEquals(List.of("R04","R02","R03","R01"), strategy.select(List.of(past.snapshot())));
-        assertEquals(List.of("R01","R02","R03","R04"), strategy.select(List.of()));
+        var ranked = strategy.select(List.of(past.snapshot()));
+        assertEquals("R04", ranked.get(0));
+        assertTrue(ranked.indexOf("R02") < ranked.indexOf("R03"));
+        assertTrue(ranked.indexOf("R03") < ranked.indexOf("R01"));
+        assertEquals(Catalogue.ALL.stream().map(CaseQuestion::id).sorted().toList(), strategy.select(List.of()));
+    }
+
+    @Test void everyCaseHasABundledImageAndSource() {
+        assertEquals(22, Catalogue.ALL.size());
+        assertEquals(20, Catalogue.ALL.stream().map(CaseQuestion::image).distinct().count());
+        for (var q : Catalogue.ALL) {
+            assertNotNull(getClass().getResource("/static" + q.image()));
+            assertFalse(q.credit().isBlank());
+            assertTrue(q.source().startsWith("https://commons.wikimedia.org/"));
+        }
     }
 }
