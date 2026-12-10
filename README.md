@@ -60,4 +60,5 @@ The packaged images are resized grayscale JPEGs. Original pixel orientation is p
 ## Project notes
 
 - [Requirements, use cases and UML](docs/DESIGN.md)
-- [Implementation brief and refactoring notes](docs/DEVELOPMENT.md)
+- [Generation and refactoring instructions](docs/PROMPTS.md)
+- [Development notes and test evidence](docs/DEVELOPMENT.md)

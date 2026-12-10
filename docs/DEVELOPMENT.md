@@ -2,7 +2,7 @@
 
 ## Exam and practice requirements
 
-Codex generated the initial application and tests from the project brief. Two requirements shaped the grading and persistence code.
+Codex generated the initial application and tests from the [implementation brief](PROMPTS.md). Two requirements shaped the grading and persistence code.
 
 > In Exam, the learner saves and revises answers until submission, then sees one final score.
 
