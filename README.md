@@ -57,10 +57,8 @@ At the `local-baseline` tag, score calculation, feedback, review and adaptive st
 
 The packaged images are resized grayscale JPEGs. Original pixel orientation is preserved. The images are bundled for offline use. [Image credits for the complete bank](IMAGE_CREDITS.md) give the source, author and reuse terms for every image. Teaching keys were checked against those descriptions.
 
-## Development
+## Project notes
 
-The implementation and tests were generated with an LLM using the course assignment and project design brief.
+[Requirements, use cases and UML](docs/DESIGN.md)
 
-## Project materials
-
-[Requirements, use cases and UML](docs/DESIGN.md) and [AI-assisted development record](docs/DEVELOPMENT.md).
+Codex generated the initial session and grading code and tests. The [development notes](docs/DEVELOPMENT.md) include the project prompts.
