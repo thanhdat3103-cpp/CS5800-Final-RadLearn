@@ -4,12 +4,12 @@ A single-user chest radiography learning application for CS 5800 Part 1. One Spr
 
 ## Run
 
-Use a Java 17 or newer JDK and Maven 3.9. From this directory run `mvn test` or `mvn package`. Launch the build with `java -jar target/radlearn-0.1.0.jar` and open http://127.0.0.1:8080. A prebuilt JAR is included in the enclosing download. In IntelliJ, open this directory's pom.xml as a project, select JDK 17 and run the RadLearn main class. Use this directory as the working directory each time so the app finds the same data file.
+Use a Java 17 or newer JDK and Maven 3.9. From this directory run `mvn test` or `mvn package`. Launch the build with `java -jar target/radlearn-0.1.0.jar` and open http://127.0.0.1:8080. In IntelliJ, open this directory's pom.xml as a project, select JDK 17 and run the RadLearn main class. Use this directory as the working directory each time so the app finds the same data file.
 
 ## Use cases
 
 - **Study.** Open a chest image, choose an answer, and check it once. Read the feedback and image credit. Finish practice to review each response.
-- **Exam.** Choose a 2-question, 10-question or full-length exam, then save answers, revise it, or leave it blank. Submit to reveal the key and score. A blank scores zero. A completed exam can be viewed repeatedly. Return to the home page to find an earlier session.
+- **Exam.** Choose a 2-question, 10-question or full-length exam, then save or revise each answer. Questions can also be left blank. Submit to reveal the key and score. A blank scores zero. A completed exam can be viewed repeatedly. Return to the home page to find an earlier session.
 - **Adaptive.** Start a practice session from the home page. Unanswered cases across the learner's history come first. Within each group, sort by rising topic accuracy, then case ID. A topic without scored attempts starts at 0.5. Active exam drafts are excluded. The order is fixed for the session and saved on disk.
 
 ## Architecture
@@ -59,6 +59,5 @@ The packaged images are resized grayscale JPEGs. Original pixel orientation is p
 
 ## Project notes
 
-[Requirements, use cases and UML](docs/DESIGN.md)
-
-Codex generated the initial session and grading code and tests. The [development notes](docs/DEVELOPMENT.md) include the project prompts.
+- [Requirements, use cases and UML](docs/DESIGN.md)
+- [Implementation brief and refactoring notes](docs/DEVELOPMENT.md)

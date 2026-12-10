@@ -1,9 +1,15 @@
-# Development record
+# Development notes
 
-The project selection criteria covered feasibility, use cases, architecture and seven design patterns.
+## Exam and practice requirements
 
-The design brief specified two independent local applications, seven patterns in each, and acceptance tests for both.
+Codex generated the initial application and tests from the project brief. Two requirements shaped the grading and persistence code.
 
-An LLM generated the Java implementation and its tests. The initial source is preserved at the local-baseline tag. The local-refactor tag identifies the first change in responsibility. The repository README names the affected classes and explains the benefit. The implementation was exercised through HTTP and the browser as well as domain tests. The two applications have independent builds and data stores.
+> In Exam, the learner saves and revises answers until submission, then sees one final score.
 
-The design began with two source images and four questions. The final catalogue adds eighteen attributed images and questions, and preserves the original identifiers for previously saved sessions. Published image descriptions were used to check the teaching keys. The credit register lists the creators, source links, licenses and transformations. No independent clinical review is claimed.
+> Save a draft answer, close the app, restart using the same data directory and resume.
+
+A draft stores the question order, current position and selected answers in H2. Exam feedback becomes available on submission. The restart test saves one correct answer in a two-question exam, reopens the same database and submits the exam with the other answer blank. The expected score is 1/2. [HTTP acceptance tests](../src/test/java/edu/cs5800/radlearn/WebAcceptanceTest.java)
+
+## Grading change
+
+The baseline checked an answer against its key in four places. The refactor moved that check into `CaseQuestion.isCorrect`, so feedback, review, scores and adaptive practice treat an unanswered question the same way. [Changes from baseline to refactor](https://github.com/thanhdat3103-cpp/CS5800-Final-RadLearn/compare/local-baseline...local-refactor)
